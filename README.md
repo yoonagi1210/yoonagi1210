@@ -21,5 +21,5 @@
 - 개인 프로젝트로 풀스택 웹 서비스 만들기
 - 기존 프로젝트 문서화와 리팩터링
 
-<!-- ### 📫 Contact
-- Email: (새 이메일 만들면 추가) -->
+### 📫 Contact
+- Email: yoovvonvvoo@gmail.com
